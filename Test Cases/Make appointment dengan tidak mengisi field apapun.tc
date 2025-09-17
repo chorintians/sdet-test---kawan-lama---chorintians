@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Make appointment dengan tidak mengisi field apapun</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0990910c-2032-470c-bdc4-ad88be6d353c</testCaseGuid>
+</TestCaseEntity>
